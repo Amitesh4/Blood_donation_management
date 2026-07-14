@@ -1,0 +1,6 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Large datasets (optional, but highly recommended if your dataset files are large)
+datasets/
